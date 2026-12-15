@@ -6,11 +6,10 @@
     {
       "customType": "regex",
       "managerFilePatterns": [
-        "/(^|/)Dockerfile$/",
-        "/(^|/)config\\.yaml$/"
+        "/(^|/)Dockerfile$/"
       ],
       "matchStrings": [
-        "# renovate: datasource=(?<datasource>[a-z-]+) depName=(?<depName>\\S+)\\s+(?:ARG \\w+=|version: .)(?<currentValue>[0-9.]+)"
+        "# renovate: datasource=(?<datasource>[a-z-]+) depName=(?<depName>\\S+)\\s+ARG \\w+=(?<currentValue>[0-9.]+)"
       ]
     }
   ],
@@ -31,7 +30,7 @@
       "labels": ["pihole-update"],
       "prBodyNotes": [
         "Read the release notes before merging: https://github.com/pi-hole/docker-pi-hole/releases",
-        "Test on a live HAOS host, then bump the app changelog."
+        "Test on a live HAOS host before deploying the image update."
       ]
     }
   ]
