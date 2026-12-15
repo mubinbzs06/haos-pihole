@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.0
+
+- Publish a new Home Assistant OS app package version.
+- Decouple the HAOS app version from the upstream Pi-hole image version.
+- Keep the official Pi-hole image pinned to `pihole/pihole:2026.11.0`; no Pi-hole software upgrade is included.
+
 ## 2026.11.0
 
 - Update the official Pi-hole base image to `pihole/pihole:2026.11.0`.

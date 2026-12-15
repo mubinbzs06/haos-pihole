@@ -1,4 +1,4 @@
-#Renovate bumps this together with "version" in config.yaml.
+# Renovate updates this upstream image pin independently of the HAOS app version.
 # renovate: datasource=docker depName=pihole/pihole
 ARG PIHOLE_VERSION=2026.11.0
 FROM pihole/pihole:${PIHOLE_VERSION}
