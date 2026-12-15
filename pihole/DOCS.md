@@ -1,7 +1,6 @@
 # Pi-hole for Home Assistant OS
 
 ## What this app runs
-
 This app runs the official multi-architecture `pihole/pihole:2026.11.0`
 container image. It does not fork, rebuild, or modify Pi-hole source code.
 
@@ -74,8 +73,12 @@ No upstream resolver is hard-coded by this app. Configure upstream DNS through
 the Pi-hole web interface after startup. Select a resolver that is reachable
 from the Home Assistant host's network.
 
-## Version updates
+## Versioning
 
-The app version is the official Pi-hole Docker image tag. Update the version
-only after reviewing the official Pi-hole release notes and confirming that
-the new image supports the target architectures.
+The Home Assistant OS app package version is maintained independently from
+the upstream Pi-hole container image tag. The current app package is
+`2026.12.0`; it continues to use `pihole/pihole:2026.11.0`.
+
+Renovate tracks only the Dockerfile image pin. Image updates therefore do not
+silently change the app package version; review and update the app changelog
+separately when preparing a package release.
