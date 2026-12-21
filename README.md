@@ -12,7 +12,7 @@ does not fork, copy, or modify Pi-hole's source code.
 validated on a live Home Assistant OS host.**
 
 The app currently targets `aarch64` and `amd64` systems and pins the official
-Pi-hole image to `2026.11.0`.
+Pi-hole image to `2026.12.0` (Core 6.7, Web 6.6.2, FTL 6.9.1).
 
 ## Current app settings
 
