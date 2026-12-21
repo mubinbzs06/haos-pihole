@@ -3,6 +3,7 @@ version: "2026.12.0"
 slug: "pihole"
 description: "Run the official Pi-hole container on Home Assistant OS."
 url: "https://github.com/mubinbzs06/haos-pihole"
+image: "ghcr.io/mubinbzs06/haos-pihole"
 init: false
 arch:
   - aarch64
