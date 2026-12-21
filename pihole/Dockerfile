@@ -1,6 +1,6 @@
 # Renovate updates this upstream image pin independently of the HAOS app version.
 # renovate: datasource=docker depName=pihole/pihole
-ARG PIHOLE_VERSION=2026.11.0
+ARG PIHOLE_VERSION=2026.12.0
 FROM pihole/pihole:${PIHOLE_VERSION}
 
 # The Pi-hole image is Alpine-based and already ships bash and jq.
