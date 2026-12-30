@@ -79,8 +79,8 @@ from the Home Assistant host's network.
 The Home Assistant OS app package version and the upstream Pi-hole container
 image tag are separate version numbers. The app package version is declared
 in `config.yaml`; the upstream image version is pinned in the Dockerfile.
-They do not have to match, although this release uses
-`2026.12.0` for both.
+They do not have to match. This app package release is `2026.12.1` and
+continues to use the official Pi-hole image `2026.12.0`.
 
 Increment the app package version when publishing an app update so Home
 Assistant can detect the new release. Review the upstream image pin and update
