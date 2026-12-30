@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.1
+
+- Publish a new Home Assistant OS app package version so Home Assistant can detect the release.
+- Keep the official Pi-hole base image pinned to `pihole/pihole:2026.12.0`; no Pi-hole software upgrade is included.
+
 ## 2026.12.0
 
 - Publish Home Assistant OS app package version `2026.12.0`.
