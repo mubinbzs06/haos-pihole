@@ -1,7 +1,8 @@
 # Pi-hole for Home Assistant OS
 
 ## What this app runs
-This app runs the official multi-architecture `pihole/pihole:2026.11.0`
+
+This app runs the official multi-architecture `pihole/pihole:2026.12.0`
 container image. It does not fork, rebuild, or modify Pi-hole source code.
 
 The app is experimental and has not yet been validated on a live Home Assistant
@@ -75,10 +76,14 @@ from the Home Assistant host's network.
 
 ## Versioning
 
-The Home Assistant OS app package version is maintained independently from
-the upstream Pi-hole container image tag. The current app package is
-`2026.12.0`; it continues to use `pihole/pihole:2026.11.0`.
+The Home Assistant OS app package version and the upstream Pi-hole container
+image tag are separate version numbers. The app package version is declared
+in `config.yaml`; the upstream image version is pinned in the Dockerfile.
+They do not have to match, although this release uses
+`2026.12.0` for both.
 
-Renovate tracks only the Dockerfile image pin. Image updates therefore do not
-silently change the app package version; review and update the app changelog
-separately when preparing a package release.
+Increment the app package version when publishing an app update so Home
+Assistant can detect the new release. Review the upstream image pin and update
+the changelog separately when preparing a release. Renovate tracks the
+Dockerfile image pin; an upstream image update does not automatically change
+the Home Assistant OS app package version.
